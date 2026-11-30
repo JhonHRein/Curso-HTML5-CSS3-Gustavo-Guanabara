@@ -58,6 +58,7 @@ section#login > div#formulario {
 
 div#formulario > h1 {
    font-size: 2em;
+   text-align: center;
 }
 div#formulario > p {
     font-size: 1.2em;
@@ -65,15 +66,40 @@ div#formulario > p {
 
 form > div.campo {
     background-color: #602c82c1;
+    border: 2px solid #602c82c1;
     width: 100%;
     display: block;
     height: 40px;
-    border-radius: 5px;
+    border-radius: 8px;
     margin: 5px 0px;
 }
 
 div.campo > label {
     display: none;
+}
+
+div.campo > span {
+    color: white;
+    /*background-color: black;*/
+    font-size: 2em;
+    width: 40px;
+    padding: 5px;
+}
+
+div.campo > input {
+    background-color: #80c882d0;
+    font-size: 1em;
+    width: calc(100% - 44px);   /*Utilizar a funçao calc() para encaixar */
+    transform: translateY(-13px);
+    height: 100%;
+    border: 0px ;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+div.campo > input:focus-within {
+    background-color: white;
+
 }
 
 form > input[type=submit] {
