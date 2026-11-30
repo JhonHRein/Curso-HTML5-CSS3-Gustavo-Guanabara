@@ -16,6 +16,7 @@ Desktop: de 992px até 1200px
     
     section#login {
         width: 80vw;
+        height: 280px;
     }
     section#login > div#imagem {
         float: left;
@@ -25,6 +26,15 @@ Desktop: de 992px até 1200px
     section#login > div#formulario {
         float: right;
         width: 70%;
+    }
+
+    div#formulario > h1 {
+        font-size: 2em;
+    }
+    
+    div#formulario > p {
+        font-size: 1em;
+        margin: 20px;
     }
 }
 
@@ -36,6 +46,7 @@ Desktop: de 992px até 1200px
 
     section#login {
         width: 950px;
+        height: 350px;
     }
     section#login > div#imagem {
         float: right;
